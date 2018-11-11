@@ -1,6 +1,6 @@
 Welcome to the polymorph wiki!
 
-To make it more fun, I recommend that you start doing this case study: [Modifying FTP in real time](https://github.com/shramos/polymorph/wiki/0.-Modifying-FTP-packets-in-real-time) that will guide you through the different points of the Wiki in a practical way.
+To make it more fun, I recommend that you start doing this case study: [Modifying FTP packets in real time to authenticate with any username](https://github.com/shramos/polymorph/wiki/0.-Modifying-FTP-packets-in-real-time) that will guide you through the different points of the Wiki in a practical way.
 
 ## Index
 0. [Case Study: Modifying FTP in real time](https://github.com/shramos/polymorph/wiki/0.-Modifying-FTP-packets-in-real-time)
