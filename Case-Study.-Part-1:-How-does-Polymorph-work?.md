@@ -1,4 +1,4 @@
-# How does Polymorph work? Simple case study
+# How does Polymorph work?
 The way Polymorph works is quite simple. The first step is to capture a network packet equivalent to the type of network packets you wish to modify on the fly afterwards. To do this, we execute the following command in Polymorph's main interface:
 ```
 PH > capture -f icmp 
