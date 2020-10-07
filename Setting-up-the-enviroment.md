@@ -10,9 +10,9 @@ After installing the above requirements, install Polymorph by running the follow
 pip3 install git+https://github.com/kti/python-netfilterqueue
 pip3 install polymorph
 ```
-If everything went well, you can access Polymorph by using the `polymorph` command on a terminal of your operating system.
+If everything went well, you can access Polymorph by using the `polymorph` command on a terminal of your operating system. **Polymorph requires administration permissions for its execution, therefore, it is important that you use the administrator user to run the tool.**
 ```
-kali@kali:~$ polymorph
+kali@kali:~# polymorph
 
 
  ██████╗  ██████╗ ██╗  ██╗   ██╗███╗   ███╗ ██████╗ ██████╗ ██████╗ ██╗  ██╗
