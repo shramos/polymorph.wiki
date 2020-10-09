@@ -22,7 +22,7 @@ rtt min/avg/max/mdev = 0.020/0.046/0.075/0.022 ms
 ```
 Once the ICMP traffic is generated, we can stop Polymorph's sniffing process with the combination `ctrl + C`, Polymorph will parse the captured network packets and generate a data structure called **template**. 
 ```
-PH > capture -f icmp 
+PH > capture -i lo -f icmp 
 [+] Waiting for packets...
 
 (Press Ctr-C to exit)
